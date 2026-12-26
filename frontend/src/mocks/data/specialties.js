@@ -1,0 +1,42 @@
+export const SPECIALTIES = [
+  {
+    _id: "665f0d000000000000000001",
+    name: "Cardiology",
+    description: "Diagnosis and treatment of heart and cardiovascular conditions.",
+    is_active: true,
+    created_at: "2024-11-15T08:00:00Z",
+    updated_at: "2024-11-15T08:00:00Z",
+  },
+  {
+    _id: "665f0d000000000000000002",
+    name: "Pediatrics",
+    description: "Medical care for infants, children, and adolescents.",
+    is_active: true,
+    created_at: "2024-11-15T08:05:00Z",
+    updated_at: "2024-11-15T08:05:00Z",
+  },
+  {
+    _id: "665f0d000000000000000003",
+    name: "Dermatology",
+    description: "Diagnosis and treatment of skin, hair, and nail conditions.",
+    is_active: true,
+    created_at: "2024-11-15T08:10:00Z",
+    updated_at: "2024-11-15T08:10:00Z",
+  },
+  {
+    _id: "665f0d000000000000000004",
+    name: "Orthopedics",
+    description: "Treatment of musculoskeletal injuries and disorders.",
+    is_active: true,
+    created_at: "2024-11-15T08:15:00Z",
+    updated_at: "2024-11-15T08:15:00Z",
+  },
+  {
+    _id: "665f0d000000000000000005",
+    name: "Neurology",
+    description: "Diagnosis and treatment of nervous system disorders.",
+    is_active: true,
+    created_at: "2024-11-15T08:20:00Z",
+    updated_at: "2024-11-15T08:20:00Z",
+  },
+];
