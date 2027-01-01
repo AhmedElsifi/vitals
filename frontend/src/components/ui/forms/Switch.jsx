@@ -8,11 +8,6 @@ const variants = {
     "border-line peer-checked:border-secondary peer-checked:bg-secondary peer-focus-visible:ring-secondary/20",
 };
 
-const checkedColors = {
-  default: "peer-checked:border-primary peer-checked:bg-primary",
-  success: "peer-checked:border-secondary peer-checked:bg-secondary",
-};
-
 export default function Switch({
   variant = "default",
   label = "",
@@ -28,7 +23,7 @@ export default function Switch({
   const messageId = `${inputId}-message`;
   const variantClassName = variants[variant] ?? variants.default;
   const stateClassName = error
-    ? `border-error peer-focus-visible:ring-error/20 ${checkedColors[variant] ?? checkedColors.default}`
+    ? "border-error peer-checked:border-error peer-checked:bg-error peer-focus-visible:ring-error/20"
     : variantClassName;
 
   return (
