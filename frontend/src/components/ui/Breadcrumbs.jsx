@@ -43,7 +43,7 @@ export default function Breadcrumbs({
               ) : isLink ? (
                 <Link
                   to={item.href}
-                  className="truncate rounded-xs transition-colors hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-control"
+                  className="truncate rounded-xs transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-control"
                 >
                   {item.label}
                 </Link>
