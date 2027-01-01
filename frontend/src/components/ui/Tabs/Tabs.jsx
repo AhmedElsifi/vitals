@@ -171,7 +171,7 @@ export default function Tabs({
           role="tabpanel"
           aria-labelledby={`${baseId}-tab-${activeIndex}`}
           tabIndex={0}
-          className="min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-control"
+          className="min-w-0 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-control"
         >
           {activeTab.content}
         </div>
