@@ -51,3 +51,8 @@
   --height-slot: 44px;
   --spacing-card: 16px;
 }
+
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
