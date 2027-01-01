@@ -1,3 +1,5 @@
+import Loading from "./Loading";
+
 const variants = {
   primary: `text-surface bg-primary border border-primary enabled:hover:brightness-90 enabled:active:brightness-80`,
   secondary: `text-primary bg-primary-soft border border-primary-soft enabled:hover:brightness-90 enabled:active:brightness-80`,
@@ -13,21 +15,6 @@ const sizes = {
   large: "py-4 px-6 text-[15px]",
 };
 
-const spinner = (
-  <svg
-    className="h-4 w-4 animate-spin"
-    viewBox="0 0 24 24"
-    fill="none"
-    aria-hidden="true"
-  >
-    <path
-      className="opacity-75"
-      fill="currentColor"
-      d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
-    />
-  </svg>
-);
-
 export default function Button({
   variant = "primary",
   size = "medium",
@@ -40,7 +27,11 @@ export default function Button({
   type = "button",
   ...props
 }) {
-  const iconElement = loading ? spinner : icon;
+  const iconElement = loading ? (
+    <Loading size="small" color="current" />
+  ) : (
+    icon
+  );
   const hasText =
     children !== undefined &&
     children !== null &&
